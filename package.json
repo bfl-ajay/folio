@@ -1,13 +1,14 @@
+
 {
   "name": "landing-pages",
   "version": "1.0.0",
   "description": "beautiful landing pages",
   "main": "index.js",
   "scripts": {
-  "start:tailwind": "tailwindcss --postcss -i tailwind.css -o tailwind-runtime.css -w",
-  "build:tailwind": "tailwindcss --postcss -i tailwind.css -o tailwind-build.css --minify",
-  "build": "npm run build:tailwind && node build.cjs"
-},
+    "start:tailwind": "tailwindcss -i ./css/tailwind.css -o ./css/tailwind-runtime.css --watch",
+    "build:tailwind": "tailwindcss -i ./css/tailwind.css -o ./css/tailwind-build.css --minify",
+    "build": "npm run build:tailwind && node build.cjs"
+  },
   "keywords": [
     "landing",
     "pages",
