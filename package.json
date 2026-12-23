@@ -4,10 +4,10 @@
   "description": "beautiful landing pages",
   "main": "index.js",
   "scripts": {
-    "start:tailwind": "tailwindcss --postcss -i tailwind.css -o tailwind-runtime.css -w",
-    "build:tailwind": "tailwindcss --postcss -i tailwind.css -o tailwind-build.css --minify",
-    "build": "npm run build:tailwind && mkdir -p dist && rsync -a --exclude=node_modules --exclude=.git --exclude=dist --exclude='.*' --exclude=package.json --exclude=package-lock.json --exclude='*config.js' ./ dist/"
-  },
+  "start:tailwind": "tailwindcss --postcss -i tailwind.css -o tailwind-runtime.css -w",
+  "build:tailwind": "tailwindcss --postcss -i tailwind.css -o tailwind-build.css --minify",
+  "build": "npm run build:tailwind && node build.cjs"
+},
   "keywords": [
     "landing",
     "pages",
